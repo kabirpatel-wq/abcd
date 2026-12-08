@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Velvet Cocoa</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Velvet Cocoa – Luxurious chocolate e-commerce">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#FAF5F0] text-[#2C1A0F]">
+
+<header class="sticky top-0 z-50 bg-white shadow">
+  <nav class="container mx-auto flex items-center justify-between p-4">
+    <a href="#" class="text-2xl font-bold text-[#381819]">Velvet Cocoa</a>
+    <button id="nav-toggle" class="md:hidden text-[#381819] focus:outline-none">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+    <ul id="nav-menu" class="hidden md:flex space-x-6">
+      <li><a href="#" class="hover:text-[#D4AF37]">Home</a></li>
+      <li><a href="#" class="hover:text-[#D4AF37]">Shop</a></li>
+      <li><a href="#" class="hover:text-[#D4AF37]">About</a></li>
+      <li><a href="#" class="hover:text-[#D4AF37]">Contact</a></li>
+    </ul>
+    <div class="flex items-center space-x-4">
+      <input type="search" placeholder="Search" class="px-3 py-1 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#D4AF37]">
+      <button id="cart-button" class="relative text-[#381819] focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.5 8h13l-1.5-8M7 13h10"/>
+        </svg>
+        <span id="cart-count" class="absolute -top-2 -right-2 bg-[#D4AF37] text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main class="container mx-auto py-8">
+
+  <section class="flex flex-col md:flex-row items-center bg-[#381819] text-white rounded-lg overflow-hidden">
+    <div class="md:w-1/2 p-8">
+      <h1 class="text-4xl font-bold mb-4">Indulge in Velvet Cocoa</h1>
+      <p class="mb-6">Experience the finest chocolate crafted with passion and elegance.</p>
+      <div class="space-x-4">
+        <a href="#" class="px-6 py-3 bg-[#D4AF37] text-[#381819] rounded hover:bg-[#c2952e] transition">Shop Now</a>
+        <a href="#" class="px-6 py-3 border border-[#D4AF37] rounded hover:bg-[#D4AF37] hover:text-[#381819] transition">Learn More</a>
+      </div>
+    </div>
+    <div class="md:w-1/2">
+      <img src="images/hero.jpg" alt="Velvet Cocoa Banner" class="w-full h-auto object-cover">
+    </div>
+  </section>
+
+  <section class="mt-12">
+    <div class="flex space-x-4 overflow-x-auto pb-4">
+      <button class="filter-tab px-4 py-2 rounded-full bg-[#D4AF37] text-[#381819] focus:outline-none" data-category="all">All</button>
+      <button class="filter-tab px-4 py-2 rounded-full bg-gray-200 text-[#381819] focus:outline-none" data-category="featured">Featured</button>
+      <button class="filter-tab px-4 py-2 rounded-full bg-gray-200 text-[#381819] focus:outline-none" data-category="popular">Popular</button>
+      <button class="filter-tab px-4 py-2 rounded-full bg-gray-200 text-[#381819] focus:outline-none" data-category="new">New</button>
+    </div>
+  </section>
+
+  <section class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    <article class="bg-white rounded-lg shadow p-4">
+      <img src="images/item-1.jpg" alt="Item 1" class="w-full h-48 object-cover rounded">
+      <h3 class="mt-4 text-xl font-semibold">Dark Velvet</h3>
+      <span class="inline-block bg-[#D4AF37] text-[#381819] text-xs px-2 py-1 rounded mt-2">New</span>
+      <p class="mt-2 text-lg font-bold">$12.99</p>
+      <p class="text-sm text-gray-600">70% Cocoa</p>
+      <div class="mt-4 flex space-x-2">
+        <button class="flex-1 px-3 py-1 bg-[#D4AF37] text-[#381819] rounded hover:bg-[#c2952e] transition">View Details</button>
+        <button class="flex-1 px-3 py-1 border border-[#D4AF37] rounded hover:bg-[#D4AF37] hover:text-[#381819] transition">Add to Cart</button>
+      </div>
+    </article>
+    <article class="bg-white rounded-lg shadow p-4">
+      <img src="images/item-2.jpg" alt="Item 2" class="w-full h-48 object-cover rounded">
+      <h3 class="mt-4 text-xl font-semibold">Milk Velvet</h3>
+      <span class="inline-block bg-[#D4AF37] text-[#381819] text-xs px-2 py-1 rounded mt-2">Featured</span>
+      <p class="mt-2 text-lg font-bold">$9.99</p>
+      <p class="text-sm text-gray-600">50% Cocoa</p>
+      <div class="mt-4 flex space-x-2">
+        <button class="flex-1 px-3 py-1 bg-[#D4AF37] text-[#381819] rounded hover:bg-[#c2952e] transition">View Details</button>
+        <button class="flex-1 px-3 py-1 border border-[#D4AF37] rounded hover:bg-[#D4AF37] hover:text-[#381819] transition">Add to Cart</button>
+      </div>
+    </article>
+    <article class="bg-white rounded-lg shadow p-4">
+      <img src="images/item-3.jpg" alt="Item 3" class="w-full h-48 object-cover rounded">
+      <h3 class="mt-4 text-xl font-semibold">White Velvet</h3>
+      <span class="inline-block bg-[#D4AF37] text-[#381819] text-xs px-2 py-1 rounded mt-2">Popular</span>
+      <p class="mt-2 text-lg font-bold">$11.49</p>
